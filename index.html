@@ -190,7 +190,7 @@
     .upgrade-copy {
       text-align: center;
       font-size: 0.92rem;
-      line-height: 1.7;
+      line-height: 1.75;
       color: var(--text-main);
       margin-bottom: 26px;
     }
@@ -198,6 +198,20 @@
     .upgrade-copy strong {
       color: var(--neon-cyan);
       font-weight: 600;
+    }
+
+    .email-link {
+      color: var(--neon-cyan);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dashed rgba(0, 240, 255, 0.55);
+      transition: text-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .email-link:hover {
+      color: #ffffff;
+      text-shadow: 0 0 10px rgba(0, 240, 255, 0.85);
+      border-bottom-style: solid;
     }
 
     /* Bar kemajuan neon */
@@ -339,7 +353,8 @@
     </section>
 
     <p class="upgrade-copy">
-      Portal utama <strong>myfarline.com</strong> sedang melalui fasa naik taraf sistem dan penyelarasan infrastruktur digital. Semua perkhidmatan subdomain aktif terus beroperasi seperti biasa.
+      Portal utama <strong>myfarline.com</strong> sedang melalui fasa naik taraf sistem dan penyelarasan infrastruktur digital.<br />
+      Jika ada sebarang pertanyaan, sila e-mail <a href="mailto:admin@myfarline.com" class="email-link">admin@myfarline.com</a>.
     </p>
 
     <div class="progress-wrap">
@@ -353,7 +368,7 @@
     </div>
 
     <div class="console-box" aria-label="Status sistem">
-      <div class="console-line"><span class="tag-ok">[ONLINE]</span><span>DNS &amp; TLS 1.3 Encryption Verified</span></div>
+      <div class="console-line"><span class="tag-ok">[ONLINE]</span><span>DNS & TLS 1.3 Encryption Verified</span></div>
       <div class="console-line"><span class="tag-ok">[ONLINE]</span><span>Subdomain Application Nodes Operational</span></div>
       <div class="console-line"><span class="tag-run">[UPGRADE]</span><span>Building main hub interface...<span class="cursor"></span></span></div>
     </div>
