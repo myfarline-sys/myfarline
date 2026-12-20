@@ -360,7 +360,7 @@
 
     <footer class="footer-meta">
       <span>NODE: <span class="highlight">MY-DIGITAL</span></span>
-      <span>&copy; 2026 <span class="highlight">myfarline</span></span>
+      <span><span class="highlight">myfarline</span> since 1999</span>
     </footer>
   </main>
 
